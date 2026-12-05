@@ -1,13 +1,13 @@
 # News Image — 5 December 2026
 
-![news-image-20261205](https://make.fun/badge/news-image-20261205.svg)
-![rank](https://make.fun/badge/news-image-20261205/jianzi123567/news-image-20261205/rank.svg)
-![reward](https://make.fun/badge/news-image-20261205/jianzi123567/news-image-20261205/reward.svg)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/jianzi123567/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/jianzi123567/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 ## The bounty
 
 This entry answers make.fun's `news-image-20261205` challenge: boil one
-day of world news — Friday 5 December 2026 — down to a single picture.
+day of world news — Saturday 5 December 2026 — down to a single picture.
 The prize pool is $100, divided among the fifty best entries, so the
 task is less about covering everything and more about picking the four
 stories that mattered most and making them readable at a glance.
